@@ -138,8 +138,8 @@ export const VISUALIZE_CONTENT = {
     intro: "Connect a compatible AI assistant to Power Surfacing VIZ through its MCP (Model Context Protocol) Bridge. Describe what you want in plain language, and the assistant can use VIZ tools to inspect your assembly, prepare a scene, create animations, and start rendering jobs.",
     headphonesDemo: {
       title: "Headphones exploded-view animation",
-      src: "/assets/viz-ai-headphones-20261120.mp4",
-      poster: "/assets/viz-ai-headphones-20261120-poster.jpg",
+      src: "/assets/viz-headphones-with-music-20261123.mp4",
+      poster: "/assets/viz-headphones-20261123-poster.jpg",
       caption: "Video generated with a graphic artist and AI working together.",
     },
     interactiveWorkflow: {
