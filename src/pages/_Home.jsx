@@ -177,15 +177,18 @@ function HeroSection() {
           {/* copy */}
           <div className="hero-stagger min-w-0 relative z-10">
             <h1 className="font-bold text-white tracking-tight leading-[1.1] text-3xl sm:text-5xl lg:text-[3.4rem] mt-7 mb-6">
-              <span className="lg:whitespace-nowrap">Power Surfacing Software</span>
-              <br />
-              <span className="lg:whitespace-nowrap">
-                for <RotatingWord />
+              <span className="sr-only">{HOME_CONTENT.hero.h1}</span>
+              <span aria-hidden="true" className="block">
+                <span className="lg:whitespace-nowrap">Power Surfacing Software</span>
+                <br />
+                <span className="lg:whitespace-nowrap">
+                  for <RotatingWord />
+                </span>
               </span>
             </h1>
 
             <p className="text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
-              Power Surfacing provides Windows-based software for reverse engineering, CAD design, Sub-D modeling and CAD visualization. Across the Power Surfacing product family, users can reconstruct scanned meshes, ZBrush models and STL files as editable CAD geometry, create dimension-driven sketches, feature-based solids and freeform Sub-D surfaces, or import engineering models and create product visuals. Choose from standalone applications or integrated SOLIDWORKS add-ins.
+              Power Surfacing provides Windows-based software for reverse engineering, scan-to-CAD, CAD design, Sub-D modeling, Class A surfacing, and CAD visualization. Across the Power Surfacing product family, users can reconstruct scanned meshes, ZBrush models and STL files as editable CAD geometry, create dimension-driven sketches, feature-based solids and freeform Sub-D surfaces, or import engineering models and create product visuals. Choose from standalone applications or integrated SOLIDWORKS add-ins.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link to="/products" className="btn-anim px-8 py-3.5 text-sm font-semibold text-white bg-red-600 rounded-lg inline-flex items-center gap-2">

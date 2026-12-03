@@ -10,7 +10,7 @@ export const HOME_CONTENT = {
     index: true,
   },
   hero: {
-    h1: "Power Surfacing Software for Reverse Engineering, CAD Design, Sub-D Modeling and CAD Visualization",
+    h1: "Power Surfacing Software for Reverse Engineering, Scan-to-CAD, CAD Design, Sub-D Modeling, Class A Surfacing, and CAD Visualization",
   },
   relatedLinks: [
     { label: "Power Surfacing VIZ", path: "/products/power-surfacing-visualize" },
