@@ -207,6 +207,20 @@ export default function PowerSurfacingVisualize() {
                 <p key={p.slice(0, 48)}>{p}</p>
               ))}
             </div>
+            <figure id="animation-of-colored-lights" className="m-0 mb-8 scroll-mt-28">
+              <h3 className="text-xl font-bold text-slate-900 mb-3">{C.animation.lightingVideo.title}</h3>
+              <video
+                className="block w-full aspect-video rounded-xl border border-slate-200 bg-slate-950 object-contain"
+                src={C.animation.lightingVideo.src}
+                poster={C.animation.lightingVideo.poster}
+                aria-label={C.animation.lightingVideo.title}
+                width="1920"
+                height="1080"
+                controls
+                playsInline
+                preload="none"
+              />
+            </figure>
             <h3 className="text-lg font-bold text-slate-900 mb-3">{C.animation.usesHeading}</h3>
             <ul className="space-y-3 mb-8">
               {C.animation.uses.map((item) => (

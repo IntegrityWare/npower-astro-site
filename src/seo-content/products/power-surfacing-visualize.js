@@ -334,6 +334,11 @@ export const VISUALIZE_CONTENT = {
       "Rendered animations extend a product visual into motion. They can walk someone through how a product is assembled, show details a still image leaves hidden, or present the product as it is used.",
       "Power Surfacing VIZ includes an easy-to-use keyframe animation system. Set keyframes to define how objects move over time, adjust their timing in the animation editing window, and use Play to preview the result.",
     ],
+    lightingVideo: {
+      title: "Animation of Colored Lights",
+      src: "/assets/viz-colored-lights-20261211.mp4",
+      poster: "/assets/viz-colored-lights-20261211-poster.jpg",
+    },
     usesHeading: "Animation options include:",
     uses: [
       "Explode: move components apart or bring them together to explain assembly order, part relationships, and how a product is built.",
