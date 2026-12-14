@@ -158,6 +158,17 @@ export default function PowerSurfacingVisualize() {
             <h2 id="multiple-rendering-options" className="scroll-mt-28 text-2xl font-bold text-slate-900 mb-3">{C.renderingOptions.heading}</h2>
             <p className="text-slate-700 leading-relaxed mb-4">{C.renderingOptions.intro}</p>
             <p className="text-slate-700 leading-relaxed mb-8">{C.renderingOptions.environment}</p>
+            <div id="viz-rendering-gallery" className="scroll-mt-28 mb-10" aria-labelledby="viz-rendering-gallery-heading">
+              <h3 id="viz-rendering-gallery-heading" className="text-xl font-bold text-slate-900 mb-4">Power Surfacing VIZ Gallery</h3>
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {C.renderingOptions.gallery.map((image) => (
+                  <figure key={image.src} className="m-0 min-w-0">
+                    <HoverZoomImage src={image.src} alt={image.alt} className="w-full" frameClassName="aspect-video" />
+                    <figcaption className="mt-3 text-center font-semibold text-slate-900">{image.title}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
             <div className="grid gap-8 sm:grid-cols-2 mb-10">
               {C.renderingOptions.stills.map((renderer) => (
                 <div key={renderer.name} className="min-w-0 flex flex-col">

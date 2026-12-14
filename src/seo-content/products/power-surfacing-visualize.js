@@ -76,6 +76,11 @@ export const VISUALIZE_CONTENT = {
     heading: "Multiple Rendering Options",
     intro: "Power Surfacing VIZ packages three rendering options: LuxCore, KeyShot, and Cycles. Each brings its own strengths, giving you a choice of approaches for product imagery, lighting, materials, and animation.",
     environment: "Use different HDRI (high dynamic range image) environments to simulate real-world lighting, from a bright outdoor scene to a softly lit interior or a studio setup. The environment supplies surrounding light that shapes shadows, highlights, and reflections. Comparing the same model under several HDRI environments helps you evaluate how its materials, colors, and finishes will look in different settings.",
+    gallery: [
+      { title: "Radeon ProRender", src: "/assets/viz-diamond-ring-radeon-prorender.png", alt: "Gold diamond ring in a blue presentation box rendered with Radeon ProRender" },
+      { title: "LuxCore", src: "/assets/viz-diamond-ring-luxcore.png", alt: "Gold diamond ring in a blue presentation box rendered with LuxCore" },
+      { title: "Cycles", src: "/assets/viz-diamond-ring-cycles.png", alt: "Gold diamond ring in a blue presentation box rendered with Cycles" },
+    ],
     stills: [
       {
         name: "LuxCore",
