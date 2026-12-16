@@ -168,6 +168,20 @@ export default function PowerSurfacingVisualize() {
                   </figure>
                 ))}
               </div>
+              <figure id="luxcore-ring-animation" className="m-0 mt-8 scroll-mt-28">
+                <h4 className="text-xl font-bold text-slate-900 mb-3">{C.renderingOptions.ringAnimation.title}</h4>
+                <video
+                  className="block w-full aspect-video rounded-xl border border-slate-200 bg-slate-950 object-contain"
+                  src={C.renderingOptions.ringAnimation.src}
+                  poster={C.renderingOptions.ringAnimation.poster}
+                  aria-label={C.renderingOptions.ringAnimation.title}
+                  width="2560"
+                  height="1440"
+                  controls
+                  playsInline
+                  preload="none"
+                />
+              </figure>
             </div>
             <div className="grid gap-8 sm:grid-cols-2 mb-10">
               {C.renderingOptions.stills.map((renderer) => (
