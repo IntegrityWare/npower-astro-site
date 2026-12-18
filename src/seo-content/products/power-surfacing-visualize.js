@@ -81,6 +81,11 @@ export const VISUALIZE_CONTENT = {
       { title: "LuxCore", src: "/assets/viz-diamond-ring-luxcore.png", alt: "Gold diamond ring in a blue presentation box rendered with LuxCore" },
       { title: "Cycles", src: "/assets/viz-diamond-ring-cycles.png", alt: "Gold diamond ring in a blue presentation box rendered with Cycles" },
     ],
+    opalRingAnimation: {
+      title: "Opal Ring Animation",
+      src: "/assets/viz-opal-ring-animation-20261218.mp4",
+      poster: "/assets/viz-opal-ring-animation-20261218-poster.jpg",
+    },
     ringAnimation: {
       title: "LuxCore Ring Animation",
       src: "/assets/viz-luxcore-ring-animation-20261216.mp4",

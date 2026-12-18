@@ -182,6 +182,20 @@ export default function PowerSurfacingVisualize() {
                   preload="none"
                 />
               </figure>
+              <figure id="opal-ring-animation" className="m-0 mt-8 scroll-mt-28">
+                <h4 className="text-xl font-bold text-slate-900 mb-3">{C.renderingOptions.opalRingAnimation.title}</h4>
+                <video
+                  className="block w-full aspect-video rounded-xl border border-slate-200 bg-slate-950 object-contain"
+                  src={C.renderingOptions.opalRingAnimation.src}
+                  poster={C.renderingOptions.opalRingAnimation.poster}
+                  aria-label={C.renderingOptions.opalRingAnimation.title}
+                  width="3840"
+                  height="2160"
+                  controls
+                  playsInline
+                  preload="none"
+                />
+              </figure>
             </div>
             <div className="grid gap-8 sm:grid-cols-2 mb-10">
               {C.renderingOptions.stills.map((renderer) => (
